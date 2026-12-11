@@ -1,4 +1,4 @@
-$apiKey = "sk_1477a0b0a31e89b834b1e17ca4468c02a6e8bf554f621c5a"
+$apiKey =
 $voiceId = "Xb7hH8MSUJpSbSDYk0k2"
 $modelId = "eleven_multilingual_v2"
 $outDir = "public\audio"

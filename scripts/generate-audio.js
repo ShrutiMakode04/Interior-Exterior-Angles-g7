@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const API_KEY  = 'sk_1477a0b0a31e89b834b1e17ca4468c02a6e8bf554f621c5a';
+const API_KEY  = 
 const VOICE_ID = 'Xb7hH8MSUJpSbSDYk0k2';  // Alice
 const MODEL    = 'eleven_multilingual_v2';
 const OUT_DIR  = path.join(__dirname, '../public/audio');

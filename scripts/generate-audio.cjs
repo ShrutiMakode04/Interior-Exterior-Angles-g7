@@ -5,7 +5,7 @@ const https = require('https');
 const fs   = require('fs');
 const path = require('path');
 
-const API_KEY  = 'sk_1477a0b0a31e89b834b1e17ca4468c02a6e8bf554f621c5a';
+const API_KEY  =
 const VOICE_ID = 'Xb7hH8MSUJpSbSDYk0k2';
 const MODEL    = 'eleven_multilingual_v2';
 const OUT_DIR  = path.join(__dirname, '../public/audio');
